@@ -1,0 +1,289 @@
+
+/* Basic Settings */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #111111;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+
+/* Navigation Bar */
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 4%;
+    background-color: #080808;
+    border-bottom: 1px solid #292929;
+}
+
+.logo {
+    color: #e50914;
+    font-size: 32px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.navbar {
+    display: flex;
+    gap: 30px;
+}
+
+.navbar a {
+    color: #bbbbbb;
+    text-decoration: none;
+    font-size: 15px;
+    padding: 12px 18px;
+    border-radius: 5px;
+}
+
+.navbar a:hover,
+.navbar .active {
+    background-color: #e50914;
+    color: white;
+}
+
+
+/* Statistics Section */
+
+.stats {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #202020;
+    padding: 22px 20px;
+    text-align: center;
+}
+
+.stat-box h1 {
+    color: #f5c518;
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+.stat-box p {
+    color: #bbbbbb;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+
+/* Movie Section */
+
+.movie-section {
+    padding: 65px 4%;
+}
+
+.section-heading {
+    margin-bottom: 30px;
+}
+
+.section-heading h1 {
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+.section-heading p {
+    color: #aaaaaa;
+    font-size: 14px;
+}
+
+
+/* Movie Container */
+.kingdom {
+    background-image: url("/images/kingdom.jfif");
+}
+
+
+.movie-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    justify-content: flex-start;
+}
+
+
+/* Movie Cards */
+
+.movie-card {
+    width: calc(25% - 19px);
+    background-color: #202020;
+    border-radius: 9px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.movie-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 5px 20px rgba(229, 9, 20, 0.25);
+}
+
+
+/* Movie Posters */
+
+.poster {
+    height: 270px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    padding: 18px 8px;
+    background-size: cover;
+    background-position: center;
+}
+
+.poster span {
+    color: white;
+    font-size: 19px;
+    font-weight: bold;
+    text-align: center;
+    text-shadow: 2px 2px 5px black;
+}
+
+
+/* Different Poster Designs */
+
+.galaxy {
+    background: radial-gradient(circle at 75% 35%, #f5c518 0 14%, transparent 15%),
+    radial-gradient(circle at 25% 25%, white 2px, transparent 3px),
+    linear-gradient(130deg, #171c87, #7122a0);
+}
+
+.chase {
+    background: radial-gradient(circle at 70% 25%, #eee 0 12%, transparent 13%),
+    linear-gradient(135deg, #3c0909, #a32626, #160909);
+}
+
+.love {
+    background: radial-gradient(ellipse at 50% 55%, #fff0f0 0 18%, transparent 19%),
+    linear-gradient(135deg, #b41465, #f05b78);
+}
+
+.laugh {
+    background: radial-gradient(circle at 50% 40%, #fff36c 0 20%, #222 21% 22%, transparent 23%),
+    linear-gradient(135deg, #f5a623, #71a63b);
+}
+
+.action {
+    background: linear-gradient(140deg, #160c0c, #9b2525, #ed711e);
+}
+
+.ocean {
+    background: linear-gradient(160deg, #061e49, #087eaa, #19c5c1);
+}
+
+.mystery {
+    background: linear-gradient(140deg, #080808, #343052, #6b397d);
+}
+
+.future {
+    background: linear-gradient(140deg, #071e39, #176e9b, #5b35a5);
+}
+
+
+/* Movie Information */
+
+.movie-info {
+    padding: 17px;
+}
+
+.movie-info h2 {
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+.movie-info p {
+    color: #bbbbbb;
+    font-size: 13px;
+    line-height: 1.5;
+    min-height: 40px;
+}
+
+.movie-info h3 {
+    color: #f5c518;
+    font-size: 17px;
+    margin: 13px 0;
+}
+
+
+/* Book Ticket Button */
+
+.book-btn {
+    display: block;
+    background-color: #e50914;
+    color: white;
+    text-decoration: none;
+    text-align: center;
+    padding: 11px;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.book-btn:hover {
+    background-color: #b20710;
+}
+
+
+/* Footer */
+
+.footer {
+    background-color: #080808;
+    text-align: center;
+    padding: 30px;
+    color: #aaaaaa;
+    line-height: 2;
+}
+
+.footer h2 {
+    color: #e50914;
+    letter-spacing: 2px;
+}
+
+
+/* Responsive Design */
+
+@media (max-width: 1000px) {
+
+    .movie-card {
+        width: calc(33.33% - 17px);
+    }
+
+}
+
+@media (max-width: 700px) {
+
+    .movie-card {
+        width: calc(50% - 13px);
+    }
+
+    .header {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .navbar {
+        gap: 5px;
+    }
+
+}
+
+@media (max-width: 450px) {
+
+    .movie-card {
+        width: 100%;
+    }
+
+    .stats {
+        flex-wrap: wrap;
+        gap: 25px;
+    }
+
+}

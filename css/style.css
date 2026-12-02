@@ -1,0 +1,314 @@
+
+/* GOOGLE FONT */
+
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800&display=swap');
+
+
+/* BASIC SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #080808;
+    color: white;
+    font-family: 'Inter', sans-serif;
+}
+
+
+/* HEADER */
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 18px 6%;
+
+    background-color: #080808;
+
+    border-bottom: 1px solid #252525;
+}
+
+
+/* LOGO */
+
+.logo {
+    font-size: 27px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    color: white;
+}
+
+.logo span {
+    color: #ff1717;
+}
+
+
+/* NAVIGATION BAR */
+
+.navbar {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #cccccc;
+
+    padding: 12px 20px;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    border-radius: 6px;
+
+    transition: 0.3s;
+}
+
+
+/* ACTIVE PAGE */
+
+.navbar a.active {
+    background-color: #ed1010;
+    color: white;
+}
+
+
+/* NAVBAR HOVER */
+
+.navbar a:hover {
+    background-color: #ed1010;
+    color: white;
+}
+
+
+/* HERO SECTION */
+
+.hero {
+
+    min-height: 520px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 70px 6%;
+
+    background-image:
+
+    linear-gradient(
+        90deg,
+        rgba(0,0,0,0.98) 0%,
+        rgba(0,0,0,0.80) 40%,
+        rgba(0,0,0,0.25) 100%
+    ),
+
+    url("../background.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+}
+
+
+/* HERO CONTENT */
+
+.hero-content {
+    max-width: 700px;
+}
+
+
+/* SMALL TAGLINE */
+
+.tagline {
+    color: #ff2424;
+
+    font-size: 13px;
+    font-weight: 700;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 20px;
+}
+
+
+/* MAIN HEADING */
+
+.hero h1 {
+
+    font-family: 'Bebas Neue', sans-serif;
+
+    font-size: 85px;
+
+    line-height: 0.95;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 22px;
+
+    font-weight: 400;
+
+}
+
+.hero h1 span {
+    color: #ff1717;
+}
+
+
+/* DESCRIPTION */
+
+.description {
+
+    font-size: 16px;
+
+    line-height: 1.8;
+
+    color: #cccccc;
+
+    max-width: 560px;
+
+    margin-bottom: 32px;
+
+}
+
+
+/* BUTTONS */
+
+.buttons {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 18px;
+
+}
+
+.buttons a {
+
+    text-decoration: none;
+
+    padding: 15px 28px;
+
+    border-radius: 5px;
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+    transition: 0.3s;
+
+}
+
+
+/* BOOK TICKETS BUTTON */
+
+.book-btn {
+
+    background-color: #ed1010;
+
+    color: white;
+
+    border: 1px solid #ed1010;
+
+}
+
+.book-btn:hover {
+
+    background-color: #b90000;
+
+    transform: translateY(-3px);
+
+}
+
+
+/* EXPLORE BUTTON */
+
+.show-btn {
+
+    background-color: rgba(255,255,255,0.10);
+
+    color: white;
+
+    border: 1px solid #777;
+
+}
+
+.show-btn:hover {
+
+    background-color: white;
+
+    color: black;
+
+    transform: translateY(-3px);
+
+}
+
+
+/* FOOTER */
+
+.footer {
+
+    padding: 25px;
+
+    text-align: center;
+
+    background-color: #080808;
+
+    border-top: 1px solid #252525;
+
+    color: #888;
+
+    font-size: 13px;
+
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    .header {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .navbar {
+        gap: 2px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .navbar a {
+        padding: 10px 12px;
+    }
+
+    .hero {
+        min-height: 500px;
+        padding: 40px 25px;
+    }
+
+    .hero h1 {
+        font-size: 58px;
+    }
+
+    .description {
+        font-size: 14px;
+    }
+
+}
+
+@media (max-width: 400px) {
+
+    .buttons {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+}

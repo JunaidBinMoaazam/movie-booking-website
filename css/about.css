@@ -1,0 +1,152 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #111111;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* Header */
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: #080808;
+}
+
+.logo {
+    color: #e50914;
+    font-size: 35px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.navbar {
+    display: flex;
+    gap: 30px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.navbar a:hover {
+    color: #e50914;
+}
+
+/* Hero Section */
+
+.hero {
+    background-color: #1c1c1c;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    color: #e50914;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #cccccc;
+    margin-bottom: 15px;
+}
+
+/* About Section */
+
+.about {
+    text-align: center;
+    padding: 70px 150px;
+}
+
+.about h1 {
+    color: #e50914;
+    margin-bottom: 25px;
+    font-size: 32px;
+}
+
+.about p {
+    color: #cccccc;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* Features Section */
+
+.features {
+    padding: 50px;
+    text-align: center;
+}
+
+.features h1 {
+    margin-bottom: 35px;
+    color: #e50914;
+}
+
+/* Feature Boxes */
+
+.feature-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.feature-box {
+    background-color: #222222;
+    padding: 30px 20px;
+    width: 25%;
+    border: 1px solid #333333;
+    border-radius: 10px;
+}
+
+.feature-box h2 {
+    color: #e50914;
+    margin-bottom: 15px;
+    font-size: 21px;
+}
+
+.feature-box p {
+    color: #cccccc;
+    line-height: 1.6;
+}
+
+.feature-box:hover {
+    background-color: #303030;
+}
+
+/* Ending Section */
+
+.ending {
+    background-color: #1c1c1c;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.ending h1 {
+    margin-bottom: 15px;
+    color: white;
+}
+
+.ending p {
+    color: #cccccc;
+}
+
+/* Footer */
+
+.footer {
+    background-color: #080808;
+    text-align: center;
+    padding: 25px;
+    color: #888888;
+}
