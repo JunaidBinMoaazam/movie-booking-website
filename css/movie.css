@@ -98,10 +98,6 @@ body {
 
 
 /* Movie Container */
-.kingdom {
-    background-image: url("/images/kingdom.jfif");
-}
-
 
 .movie-container {
     display: flex;
@@ -148,31 +144,48 @@ body {
 }
 
 
-/* Different Poster Designs */
+/* Your Movie Pictures */
 
-.galaxy {
-    background: radial-gradient(circle at 75% 35%, #f5c518 0 14%, transparent 15%),
-    radial-gradient(circle at 25% 25%, white 2px, transparent 3px),
-    linear-gradient(130deg, #171c87, #7122a0);
+.kingdom {
+    background-image: url("../image/kingdom.webp");
 }
 
-.chase {
-    background: radial-gradient(circle at 70% 25%, #eee 0 12%, transparent 13%),
-    linear-gradient(135deg, #3c0909, #a32626, #160909);
+.inception {
+    background-image: url("../image/pic2.jfif");
 }
 
-.love {
-    background: radial-gradient(ellipse at 50% 55%, #fff0f0 0 18%, transparent 19%),
-    linear-gradient(135deg, #b41465, #f05b78);
+.interstellar {
+    background-image: url("../image/pic3.jpg");
 }
+
+.spiderman {
+    background-image: url("../image/pic4.jfif");
+}
+
+
+/* New Movie Pictures */
+
+.money-heist {
+    background-image: url("../image/pic5.webp");
+}
+
+.batman {
+    background-image: url("../image/pic6.jfif");
+}
+
+.outpost {
+    background-image: url("../image/pic7.jfif");
+}
+
+.family-pack {
+    background-image: url("../image/pic8.jpg");
+}
+
+
+/* Remaining Movie Designs */
 
 .laugh {
-    background: radial-gradient(circle at 50% 40%, #fff36c 0 20%, #222 21% 22%, transparent 23%),
-    linear-gradient(135deg, #f5a623, #71a63b);
-}
-
-.action {
-    background: linear-gradient(140deg, #160c0c, #9b2525, #ed711e);
+    background: linear-gradient(135deg, #f5a623, #71a63b);
 }
 
 .ocean {
@@ -203,7 +216,7 @@ body {
     color: #bbbbbb;
     font-size: 13px;
     line-height: 1.5;
-    min-height: 40px;
+    min-height: 60px;
 }
 
 .movie-info h3 {
