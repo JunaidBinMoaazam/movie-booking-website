@@ -2,7 +2,7 @@
 A multi-page static website built with **HTML** and **CSS** for browsing movies, exploring showtimes/services, and getting in touch via a contact page.
 
 ## Live Demo & Repository
-* **Live Website:** [https://junaidbinmoaazam.github.io/movie-booking-website/contact.html](https://junaidbinmoaazam.github.io/movie-booking-website/contact.html)
+* **Live Website:** [https://junaidbinmoaazam.github.io/movie-booking-website/index.html](https://junaidbinmoaazam.github.io/movie-booking-website/index.html)
 * **GitHub Repository:** [https://github.com/junaidbinmoaazam/movie-booking-website](https://github.com/junaidbinmoaazam/movie-booking-website)
 
 ## Project Description
